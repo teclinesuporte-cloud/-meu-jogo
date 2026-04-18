@@ -1,0 +1,9 @@
+{
+  "name": "Jogo em Casais",
+  "short_name": "Jogo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#ff006e",
+  "orientation": "any"
+}
